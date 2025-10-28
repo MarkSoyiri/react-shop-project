@@ -282,7 +282,7 @@ body{
     flex-direction: column;
     text-align: center;
     overflow: hidden;
-    /* overflow: -moz-hidden-unscrollable; */
+    
     img{
         border-top-left-radius: 5px;
         border-top-right-radius: 5px;
@@ -328,7 +328,7 @@ body{
 .foodBox{
     display: flex;
     justify-content: space-between;
-    overflow: -moz-hidden-unscrollable;
+    /* overflow: -moz-hidden-unscrollable; */
     column-gap: 10px;
     overflow-x: scroll;
     scrollbar-width: none;
@@ -447,7 +447,7 @@ body{
     flex-direction: column;
     row-gap: 10px;
     overflow-y: hidden;
-    overflow-wrap: var(-moz-hidden-unscrollable);
+    /* overflow-wrap: var(-moz-hidden-unscrollable); */
     width: fit-content;
     padding: 5px;
     .findBranch{
