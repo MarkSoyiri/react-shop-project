@@ -1,4 +1,4 @@
-import logo from '../images/kfclogo.png'
+import zestylogo from '../images/zestylogo.png'
 
 function Login () {
 
@@ -6,7 +6,7 @@ function Login () {
         <>
            <div className="LoginBox">
                 <div className='formArrange'>
-                    <a href="/"><img className='logo' src={logo} alt="logo image"  /></a>
+                    <a href="/"><img className='logo' src={zestylogo} alt="logo image"  /></a>
                     <h1>SIGN IN OR CREATE ACCOUNT WITH <br/> YOUR EMAIL</h1>
                     <form action="">
                         <fieldset>

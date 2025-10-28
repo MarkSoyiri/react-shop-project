@@ -8,6 +8,7 @@ import { HomeNav,StoreLocationNav,Footer } from './components/NavFooter'
 import Menu from './pages/Menu'
 import Login from './pages/Login'
 import StoreLocation from './pages/StoreLocation'
+import Contact from './pages/Contact'
 
 function App() {
   
@@ -21,6 +22,7 @@ function App() {
             <Route path='/menu' element={<Menu/>}/>
             <Route path='/login' element={<Login/>}/>
             <Route path='/storelocation' element={<StoreLocation/>}/>
+            <Route path='/contact' element={<Contact/>}/>
           </Routes>
         </Router>
       <Footer/>

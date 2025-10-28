@@ -18,7 +18,7 @@ export function HomeNav () {
                             <li>
                                 <a href="/menu" className='OM'>OUR MENU</a>
                                 <a href="/storelocation" className='SL'>STORE LOCATION</a>
-                                <a href="" className='CW'>COUPON WALLET</a>
+                                <a href="/contact" className='CW'>COUPON WALLET</a>
                             </li>
                         </ul>
 

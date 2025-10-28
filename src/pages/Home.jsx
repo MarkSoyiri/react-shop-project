@@ -3,14 +3,19 @@ import banner from '../images/kfcbanner.jpeg'
 import { HomeHeadingNL,HomeHeadingWL } from '../components/HomeHeading';
 import { Card,MiniCard} from '../components/Card';
 import About from '../components/About';
+import zestybanner from '../images/zestybanner.png'
+
 
 function Home () {
 
     return(
             <>
-                <img className='banner' src={banner} alt="banner" />
+            <div className="bannerContainer">
+                <img className='banner' src={zestybanner} alt="banner" />
+            </div>
+                
 
-                <HomeHeadingWL heading="LIMITED TIME OFFER"/>
+                <HomeHeadingWL heading="LIMITED TIME OFFER" className="red" />
                 <div className="PageContainer"> 
                     <Card/>
                 </div>

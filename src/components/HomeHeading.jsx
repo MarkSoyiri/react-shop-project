@@ -6,7 +6,8 @@ export function HomeHeadingWL (props) {
             <div className="heading">
                 <div className="PageContainer">
                     <div className="horizontalHeading">
-                        <h1>{props.heading}</h1>
+                        <hr />
+                        <h1 className={props.className}>{props.heading}</h1>
                         <hr />
                     </div>
                 </div>

@@ -11,6 +11,7 @@ import burgers from '../images/burgers.jpeg'
 import browsecat from '../images/browsecat.png'
 
 
+
 export function Card () {
 
     const Foods = [
